@@ -178,6 +178,8 @@ footer h2 { margin: 0; font-size: 1.4rem; }
 .access .button svg { flex: none; }
 .downloads { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: min(100%,322px); }
 .downloads .button { padding-inline: 6px; }
+.downloads .button:first-child { grid-column: 1 / -1; }
+.access article > .button { align-self: center; }
 .access .status { font-size: .9rem; color: #606b78; }
 .status svg { margin-right: 3px; }
 .access details, .access .structure { width: 100%; min-width: 0; margin: 4px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
